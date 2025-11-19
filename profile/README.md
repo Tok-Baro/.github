@@ -1,4 +1,5 @@
 ## Hi there 👋
+<img width="1920" height="1080" alt="표지" src="https://github.com/user-attachments/assets/b4187f94-de52-44c4-876c-7f07db3b1035" />
 
 <!--
 
